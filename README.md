@@ -43,3 +43,7 @@ If you find this work useful, please give us a citation:
       url={https://arxiv.org/abs/2602.11451}, 
 }
 ```
+
+## Xinlin's version
+
+Implement loopformer first, then switch to explore.
